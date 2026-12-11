@@ -1,23 +1,28 @@
-# Hi, I'm Abi 👋 · `@trefeon`
+# Abi Kurniawan · `@trefeon`
 
 <p align="left">
-  <a href="https://github.com/trefeon"><img src="https://img.shields.io/github/followers/trefeon?label=Followers&style=flat-square&color=blue" alt="GitHub Followers"></a>
+  <img src="https://img.shields.io/badge/Role-Backend%20%26%20DevOps%20Engineer-2ea44f?style=flat-square" alt="Role">
+  <a href="https://linkedin.com/in/trefeon"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://github.com/trefeon?tab=repositories"><img src="https://img.shields.io/github/stars/trefeon?label=Total%20Stars&style=flat-square&color=gold" alt="Total Stars"></a>
-  <a href="https://linkedin.com/in/trefeon"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin" alt="LinkedIn"></a>
-  <img src="https://img.shields.io/badge/Focus-Backend%20%7C%20DevOps%20%7C%20AI%20Infrastructure-2ea44f?style=flat-square" alt="Focus">
+  <a href="https://github.com/trefeon"><img src="https://img.shields.io/github/followers/trefeon?label=Followers&style=flat-square&color=blue" alt="GitHub Followers"></a>
 </p>
 
 > **Backend & DevOps engineer who likes the unglamorous half of the job: proxies, Docker Compose, CI, and the 3am health check.**
 >
-> Most of my public work sits where backend services meet infrastructure: Go and TypeScript API proxies, self-hosted WARP egress relay pools, native coding-agent provider extensions, and a 389-rule linter that gates my own docs in CI. Outside AI tooling, I build real-time ops and IoT telemetry stacks, maintain Linux bringup trees for a 2016 Samsung phone and an Amlogic TV box, and write Vulkan/SPIR-V performance tooling for Adreno GPUs.
+> I build Go and TypeScript backend services, reverse proxies, Docker and WireGuard networking stacks, and CI-enforced developer tooling. Open to **Backend**, **DevOps / Platform**, and **AI Infrastructure** engineering roles.
+
+| Area | Summary |
+| :--- | :--- |
+| **Target Roles** | Backend Engineer (Go / TypeScript) · DevOps / Platform Engineer · AI Infrastructure Engineer |
+| **Core Stack** | Go, TypeScript, Python, Docker & Compose, Nginx, Linux / systemd, Cloudflare / Tailscale / WireGuard, GitHub Actions CI |
+| **What I Build** | Reverse proxies and API gateways, containerized egress relay pools, real-time ops and IoT monitoring stacks, static analysis CLIs |
+| **Open-Source Proof** | 550+ GitHub stars across original Go and TypeScript repos, plus published npm packages (`pi-freeflow`, `pi-zed-provider`) |
 
 ---
 
-## 🚀 Selected Original Projects
+## 🚀 Featured Projects: Backend, DevOps & Infrastructure
 
-*All repositories below are original builds (no forks).*
-
-### 🌐 Backend Infrastructure, Networking & Developer Tooling
+*Selected original repositories (no forks) focused on backend systems, networking, containers, and operational tooling.*
 
 <table>
   <tr>
@@ -29,7 +34,7 @@
         <img src="https://img.shields.io/npm/v/pi-freeflow?style=flat-square&color=CB3837&logo=npm&logoColor=white" alt="npm">
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
       </p>
-      <p>Multi-provider AI routing extension and relay proxy for Oh My Pi and Pi coding agents: 30+ verified free models plus dynamic model discovery (up to 1M context), thin provider architecture, distributed relay pooling, and tool-call diagnostics.</p>
+      <p>Multi-provider AI routing extension and relay proxy for Pi and Oh My Pi coding agents: 30+ verified models plus dynamic model discovery (up to 1M context), thin provider architecture, distributed relay pooling, and tool-call diagnostics.</p>
     </td>
     <td width="50%">
       <h3><a href="https://github.com/trefeon/warp-relay-pool">🌀 warp-relay-pool</a></h3>
@@ -63,19 +68,6 @@
       <p>Zero-config CLI and static rules engine scanning prose, UI code, and engineering docs for generic AI-generated patterns across <b>389 rules</b> in 7 domains, with GitHub Actions CI gating the repository's own documentation.</p>
     </td>
   </tr>
-</table>
-
-### 🔌 Native AI Coding-Agent Provider Extensions
-
-| Repository | Stack | Overview |
-| :--- | :--- | :--- |
-| [**Zed2Api**](https://github.com/trefeon/Zed2Api) <img src="https://img.shields.io/npm/v/pi-zed-provider?style=flat-square&color=CB3837&logo=npm&logoColor=white" alt="npm"> | TypeScript | Native `pi-zed-provider` extension for Pi and Oh My Pi: in-process account storage, token refresh, streaming, tool calls, and live model catalogs with no external gateway daemon. |
-| [**pi-zcode-provider**](https://github.com/trefeon/pi-zcode-provider) | TypeScript | Direct ZCode / Z.ai Start Plan provider extension for Pi and Oh My Pi with OS keyring credential decryption, live version and model catalog sync, and no background desktop app required. |
-| [**pi-commandcode-go-provider**](https://github.com/trefeon/pi-commandcode-go-provider) | TypeScript | Custom provider extension connecting Command Code Go accounts to Pi and Oh My Pi with a live auto-updating model catalog and native protocol adaptation. |
-
-### 🖥️ Enterprise Operations & Applied Web Apps
-
-<table>
   <tr>
     <td width="50%">
       <h3><a href="https://github.com/trefeon/enterprise-ops-monitor">🏢 enterprise-ops-monitor</a></h3>
@@ -85,32 +77,7 @@
         <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
         <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
       </p>
-      <p>Real-time operations visibility dashboard for End-of-Day workflows, store sync health, backups, agent status, role-based access control, and after-hours activity across a simulated retail branch network.</p>
-    </td>
-    <td width="50%">
-      <h3><a href="https://github.com/trefeon/groundease">🌱 groundease</a></h3>
-      <p>
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
-        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
-        <img src="https://img.shields.io/badge/Self--Hosted-2ea44f?style=flat-square" alt="Self-Hosted">
-      </p>
-      <p>Self-hosted TypeScript web and API monorepo for evidence-based anxiety grounding: SOS emergency session flow, pre/post SUD distress tracking, and 6 guided sensory, breathing, and cognitive techniques.</p>
-    </td>
-  </tr>
-</table>
-
-### ⚡ Systems, Linux Bringup, GPU Tooling & IoT
-
-<table>
-  <tr>
-    <td width="50%">
-      <h3><a href="https://github.com/trefeon/snapdragon-8s-gen4-sm8735-adreno825-peanuts-kit">🎮 snapdragon-8s-gen4-sm8735-adreno825-peanuts-kit</a></h3>
-      <p>
-        <img src="https://img.shields.io/badge/Vulkan%20%2F%20SPIR--V-AC162C?style=flat-square&logo=vulkan&logoColor=white" alt="Vulkan">
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-        <img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square" alt="PowerShell">
-      </p>
-      <p>Optimization and build kit for Qualcomm Snapdragon 8s Gen 4 (SM8735) / Adreno 825 (Gen8): modular C patches, an offline SPIR-V shader library optimizer, a reproducible Mesa Turnip Gen8 Android 17 build recipe, and a non-root thermal/power A/B benchmark suite.</p>
+      <p>Real-time operations visibility dashboard for End-of-Day workflows, store sync health, backups, agent telemetry, role-based access control, and after-hours activity across a simulated retail branch network.</p>
     </td>
     <td width="50%">
       <h3><a href="https://github.com/trefeon/Velesync">📡 Velesync</a></h3>
@@ -118,61 +85,34 @@
         <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
         <img src="https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white" alt="MQTT">
         <img src="https://img.shields.io/badge/Docker%20%26%20Nginx-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+        <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite">
       </p>
       <p>Containerized IoT telemetry and device monitoring stack built on asynchronous FastAPI, Eclipse Mosquitto MQTT brokering, SQLite persistence, Nginx reverse proxying, and a live web dashboard.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3><a href="https://github.com/trefeon/STB_B860H">📟 STB_B860H</a></h3>
-      <p>
-        <img src="https://img.shields.io/badge/Armbian-Linux%206.12%20LTS-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Armbian">
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-        <img src="https://img.shields.io/badge/U--Boot-Recovery-00599C?style=flat-square" alt="U-Boot">
-      </p>
-      <p>Armbian Linux toolkit, automation scripts, and installation guide for ZTE ZXV10 B860H V1/V2 (Amlogic S905X): Debian 12 Bookworm / Linux 6.12 LTS on internal eMMC plus dead-eMMC U-Boot bypass recovery.</p>
-    </td>
-    <td width="50%">
-      <h3><a href="https://github.com/trefeon/j105f">📱 j105f</a></h3>
-      <p>
-        <img src="https://img.shields.io/badge/postmarketOS-Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="postmarketOS">
-        <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" alt="C">
-        <img src="https://img.shields.io/badge/TWRP-Recovery-336699?style=flat-square" alt="TWRP">
-      </p>
-      <p>Samsung Galaxy J1 Mini (SM-J105F) revival monorepo: CI-verified custom TWRP 3.7.0 recovery, LineageOS porting tree, and postmarketOS/Alpine Linux bringup on the vendor 3.10 kernel.</p>
-    </td>
-  </tr>
-</table>
-
-### 📦 Archived Open-Source Projects
-
-<table>
-  <tr>
-    <td width="50%">
-      <h3><a href="https://github.com/trefeon/freebucks-proxy">⚡ freebucks-proxy</a></h3>
-      <p>
-        <img src="https://img.shields.io/github/stars/trefeon/freebucks-proxy?style=flat-square&color=yellow" alt="Stars">
-        <img src="https://img.shields.io/github/forks/trefeon/freebucks-proxy?style=flat-square&color=blue" alt="Forks">
-        <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go">
-        <img src="https://img.shields.io/badge/status-archived-lightgrey?style=flat-square" alt="Archived">
-      </p>
-      <p>Multi-account OpenAI-compatible gateway for coding models featuring pooled keys, session lifecycle management, and an embedded Svelte admin dashboard. Archived and no longer maintained.</p>
-    </td>
-    <td width="50%">
-      <h3><a href="https://github.com/trefeon/antigravity-universal-patch">🔧 antigravity-universal-patch</a></h3>
-      <p>
-        <img src="https://img.shields.io/badge/Shell-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white" alt="Shell">
-        <img src="https://img.shields.io/badge/QEMU-FF6600?style=flat-square&logo=qemu&logoColor=white" alt="QEMU">
-        <img src="https://img.shields.io/badge/status-archived-lightgrey?style=flat-square" alt="Archived">
-      </p>
-      <p>Compatibility patch resolving IDE language-server SIGILL crashes on older CPUs lacking modern instruction sets via transparent QEMU user-mode emulation. Archived.</p>
     </td>
   </tr>
 </table>
 
 ---
 
-## 🛠️ Tech Stack & Skills
+## 📂 Additional Original Work
+
+*Additional non-fork repositories showing breadth across TypeScript provider SDKs, full-stack apps, Linux systems bringup, and archived open-source projects.*
+
+| Repository | Stack | Summary |
+| :--- | :--- | :--- |
+| [**freebucks-proxy**](https://github.com/trefeon/freebucks-proxy) <img src="https://img.shields.io/github/stars/trefeon/freebucks-proxy?style=flat-square&color=yellow" alt="Stars"> <img src="https://img.shields.io/badge/archived-lightgrey?style=flat-square" alt="Archived"> | Go · Svelte | Multi-account OpenAI-compatible gateway with pooled keys, session lifecycle management, and an embedded Svelte admin UI. |
+| [**Zed2Api**](https://github.com/trefeon/Zed2Api) <img src="https://img.shields.io/npm/v/pi-zed-provider?style=flat-square&color=CB3837&logo=npm&logoColor=white" alt="npm"> | TypeScript | Native `pi-zed-provider` extension for Pi and Oh My Pi: in-process account storage, token refresh, streaming, tool calls, and live model catalogs. |
+| [**pi-zcode-provider**](https://github.com/trefeon/pi-zcode-provider) | TypeScript | Direct ZCode / Z.ai Start Plan provider extension with OS keyring credential decryption and live version and model catalog sync. |
+| [**pi-commandcode-go-provider**](https://github.com/trefeon/pi-commandcode-go-provider) | TypeScript | Custom Command Code Go provider extension with a live auto-updating model catalog and native protocol adaptation. |
+| [**groundease**](https://github.com/trefeon/groundease) | TypeScript · Docker | Self-hosted web and API monorepo for structured anxiety grounding sessions and pre/post distress tracking. |
+| [**STB_B860H**](https://github.com/trefeon/STB_B860H) | Linux · Python · U-Boot | Armbian Linux 6.12 LTS toolkit, automation scripts, and dead-eMMC U-Boot bypass recovery guide for Amlogic S905X hardware. |
+| [**j105f**](https://github.com/trefeon/j105f) | Linux · C · TWRP | Hardware revival monorepo for SM-J105F: CI-verified custom TWRP 3.7.0 recovery, LineageOS porting tree, and postmarketOS bringup on vendor kernel 3.10. |
+| [**snapdragon-8s-gen4-sm8735-adreno825-peanuts-kit**](https://github.com/trefeon/snapdragon-8s-gen4-sm8735-adreno825-peanuts-kit) | Vulkan · SPIR-V · Python · C | Modular C patches, offline SPIR-V shader optimizer, reproducible Mesa Turnip Gen8 Android 17 build recipe, and thermal/power A/B benchmark suite. |
+| [**antigravity-universal-patch**](https://github.com/trefeon/antigravity-universal-patch) <img src="https://img.shields.io/badge/archived-lightgrey?style=flat-square" alt="Archived"> | Shell · QEMU | Transparent QEMU user-mode compatibility patch resolving IDE language-server SIGILL crashes on older CPUs. |
+
+---
+
+## 🛠️ Tech Stack
 
 <div align="left">
 
@@ -214,7 +154,7 @@
   <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite">
 </p>
 
-### ⚡ Systems, Embedded & Low-Level
+### ⚡ Systems & Low-Level Depth
 <p>
   <img src="https://img.shields.io/badge/Linux%20Kernel%20Porting-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux Kernel">
   <img src="https://img.shields.io/badge/Armbian%20Linux-FCC624?style=flat-square&logo=armbian&logoColor=white" alt="Armbian">
@@ -228,7 +168,7 @@
 
 ---
 
-## 📊 GitHub Analytics & Metrics
+## 📊 GitHub Analytics
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=trefeon&theme=tokyonight" alt="Trefeon's GitHub Profile Details" width="100%">
@@ -240,21 +180,12 @@
 
 ---
 
-## 🌱 Current Engineering Focus
+## 📫 Hiring & Contact
 
-- 🌐 **Backend Proxies & AI Infrastructure**: Building low-latency Go and TypeScript proxies, multi-provider routing layers, health checks, and native coding-agent provider extensions (`pi-freeflow`, `agentrouter-spoof-proxy`, `Zed2Api`, `pi-zcode-provider`, `pi-commandcode-go-provider`).
-- 🛰️ **Self-Hosted Networking & DevOps**: Operating containerized Docker/MicroWARP egress relay pools with Cloudflare Tunnel and Tailscale routing, systemd automation, and CI quality gates (`warp-relay-pool`, `zero-slop`).
-- 🖥️ **Operations & Telemetry Systems**: Designing real-time operational monitoring dashboards and containerized FastAPI/MQTT pipelines (`enterprise-ops-monitor`, `Velesync`).
-- 🐧 **Linux Systems & GPU Tooling**: Maintaining Armbian and postmarketOS hardware bringup trees alongside offline SPIR-V and Mesa Turnip optimization workflows (`STB_B860H`, `j105f`, `snapdragon-8s-gen4-sm8735-adreno825-peanuts-kit`).
+Open to **Backend Engineer (Go / TypeScript)**, **DevOps / Platform Engineer**, and **AI Infrastructure** roles.
 
----
-
-## 📫 Open to Opportunities & Collaboration
-
-Open to **Backend**, **DevOps**, and **Infrastructure Engineering** roles.
-
-- **GitHub**: [@trefeon](https://github.com/trefeon)
 - **LinkedIn**: [linkedin.com/in/trefeon](https://linkedin.com/in/trefeon)
+- **GitHub**: [@trefeon](https://github.com/trefeon)
 
 ---
 

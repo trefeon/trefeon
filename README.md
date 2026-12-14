@@ -1,22 +1,22 @@
 # Abi Kurniawan · `@trefeon`
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Role-Backend%20%26%20DevOps%20Engineer-2ea44f?style=flat-square" alt="Role">
+  <img src="https://img.shields.io/badge/Role-IT%20Infra%2C%20Backend%20%26%20DevOps-2ea44f?style=flat-square" alt="Role">
   <a href="https://linkedin.com/in/trefeon"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://github.com/trefeon?tab=repositories"><img src="https://img.shields.io/github/stars/trefeon?label=Total%20Stars&style=flat-square&color=gold" alt="Total Stars"></a>
   <a href="https://github.com/trefeon"><img src="https://img.shields.io/github/followers/trefeon?label=Followers&style=flat-square&color=blue" alt="GitHub Followers"></a>
 </p>
 
-> **Backend & DevOps engineer who likes the unglamorous half of the job: proxies, Docker Compose, CI, and the 3am health check.**
+> **IT Infrastructure, Backend & DevOps engineer who likes the unglamorous half of the job: proxies, Docker Compose, Proxmox recovery, CI, and the 3am health check.**
 >
-> I build Go and TypeScript backend services, reverse proxies, Docker and WireGuard networking stacks, and CI-enforced developer tooling. Open to **Backend**, **DevOps / Platform**, and **AI Infrastructure** engineering roles.
+> I build Go and TypeScript backend services, reverse proxies, Docker and WireGuard networking stacks, and CI-enforced developer tooling, backed by multi-branch Linux/Windows infrastructure and internal application support. Open to **IT Infrastructure / Application Support**, **Backend**, **DevOps / Platform**, and **AI Infrastructure** roles.
 
 | Area | Summary |
 | :--- | :--- |
-| **Target Roles** | Backend Engineer (Go / TypeScript) · DevOps / Platform Engineer · AI Infrastructure Engineer |
-| **Core Stack** | Go, TypeScript, Python, Docker & Compose, Nginx, Linux / systemd, Cloudflare / Tailscale / WireGuard, GitHub Actions CI |
+| **Target Roles** | IT Infrastructure / Application Support · Backend Engineer (Go / TypeScript) · DevOps / Platform Engineer · AI Infrastructure Engineer |
+| **Core Stack** | Go, TypeScript, Python, PostgreSQL, Docker & Compose, Nginx, Linux / systemd, Proxmox VE / PBS, Cloudflare / Tailscale / WireGuard, GitHub Actions CI |
 | **What I Build** | Reverse proxies and API gateways, containerized egress relay pools, real-time ops and IoT monitoring stacks, static analysis CLIs |
-| **Open-Source Proof** | 550+ GitHub stars across original Go and TypeScript repos, plus published npm packages (`pi-freeflow`, `pi-zed-provider`) |
+| **Open-Source Proof** | 570+ GitHub stars across original Go and TypeScript repos, plus published npm packages (`pi-freeflow`, `pi-zed-provider`) |
 
 ---
 
@@ -138,7 +138,7 @@
   <img src="https://img.shields.io/badge/WireGuard%20%2F%20WARP-88171A?style=flat-square&logo=wireguard&logoColor=white" alt="WireGuard">
   <img src="https://img.shields.io/badge/GitHub%20Actions%20CI-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
   <img src="https://img.shields.io/badge/Linux%20%26%20systemd-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux">
-  <img src="https://img.shields.io/badge/Proxmox%20VE-E57000?style=flat-square&logo=proxmox&logoColor=white" alt="Proxmox">
+  <img src="https://img.shields.io/badge/Proxmox%20VE%20%2F%20PBS-E57000?style=flat-square&logo=proxmox&logoColor=white" alt="Proxmox">
   <img src="https://img.shields.io/badge/MikroTik%20RouterOS-29323C?style=flat-square&logo=mikrotik&logoColor=white" alt="MikroTik">
 </p>
 
@@ -182,7 +182,7 @@
 
 ## 📫 Hiring & Contact
 
-Open to **Backend Engineer (Go / TypeScript)**, **DevOps / Platform Engineer**, and **AI Infrastructure** roles.
+Open to **IT Infrastructure / Application Support**, **Backend Engineer (Go / TypeScript)**, **DevOps / Platform Engineer**, and **AI Infrastructure** roles.
 
 - **LinkedIn**: [linkedin.com/in/trefeon](https://linkedin.com/in/trefeon)
 - **GitHub**: [@trefeon](https://github.com/trefeon)

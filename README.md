@@ -3,7 +3,6 @@
 <p align="left">
   <img src="https://img.shields.io/badge/Focus-IT%20Infra%20%7C%20App%20Support%20%7C%20DevOps%20%7C%20Backend-2ea44f?style=flat-square" alt="Role Focus">
   <a href="https://linkedin.com/in/trefeon"><img src="https://img.shields.io/badge/LinkedIn-trefeon-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:trefeon@gmail.com"><img src="https://img.shields.io/badge/Email-trefeon%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://github.com/trefeon"><img src="https://img.shields.io/github/followers/trefeon?label=Followers&style=flat-square&color=blue" alt="GitHub Followers"></a>
 </p>
 
@@ -64,5 +63,4 @@ Additional systems and embedded Linux repositories: [**STB_B860H**](https://gith
 ## Contact
 
 - **LinkedIn**: [linkedin.com/in/trefeon](https://linkedin.com/in/trefeon)
-- **Email**: [trefeon@gmail.com](mailto:trefeon@gmail.com)
 - **GitHub**: [@trefeon](https://github.com/trefeon)
